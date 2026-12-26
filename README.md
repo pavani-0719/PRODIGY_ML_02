@@ -45,7 +45,7 @@ The project helps identify different customer segments, understand purchasing be
 ![Customer Clusters](screenshots/customer_segments.png)
 
 ### Elbow Method
-![Elbow Method](screenshots/elbow_method.png)
+![Elbow Method](screenshots/elbow_graph.png)
 
 ## ✨ Key Features
 
